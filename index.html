@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goodness Iibi Wariboko — Doctoral Researcher, AI Governance in K–12 Education</title>
+<meta name="description" content="Doctoral researcher designing an integrated generative-AI governance architecture for K–12 education: a five-layer framework, an orchestration spine, and a readiness index. Research portfolio, publications, teaching and applied tools.">
+<meta name="author" content="Goodness Iibi Wariboko">
+<meta name="theme-color" content="#0d1b2c">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="goodness_wariboko.jpg">
+<meta property="og:title" content="Goodness Iibi Wariboko — Doctoral Researcher, AI Governance in K–12 Education">
+<meta property="og:description" content="An integrated governance architecture for generative AI in schools: framework, orchestration, measurement.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230d1b2c'/><text y='72' x='50' font-size='62' font-family='Georgia,serif' fill='%23d9b26a' text-anchor='middle'>W</text></svg>">
+
+<!--
+  ============================================================
+  OUTSTANDING ITEMS
+  Every unresolved fact is wrapped in <span class="todo">…</span>
+  and renders with an amber highlight. Search the file for
+  class="todo" to find them all. Replace the text and delete the
+  wrapper. When none remain, the page is application-ready.
+  ============================================================
+-->
+
+<style>
+:root{
+  --page:#0d1b2c;
+  --page-2:#132539;
+  --page-3:#16293f;
+  --ink:#eef2f7;
+  --muted:#a9b9cb;
+  --faint:#7e90a6;
+  --rule:#22374e;
+  --rule-strong:#33506d;
+  --accent:#d9b26a;
+  --accent-dim:#b9924a;
+  --link:#e3c68f;
+  --max:820px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{
+  margin:0;
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  background:var(--page);color:var(--ink);
+  line-height:1.62;font-size:17px;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+/* ---------- Nav ---------- */
+nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(13,27,44,.94);
+  backdrop-filter:saturate(160%) blur(9px);
+  border-bottom:1px solid var(--rule);
+}
+nav .navwrap{
+  max-width:var(--max);margin:0 auto;padding:11px 32px;
+  display:flex;flex-wrap:wrap;gap:2px 17px;align-items:center;
+  font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+}
+nav a{color:var(--muted);text-decoration:none;padding:3px 0;border-bottom:1.5px solid transparent}
+nav a:hover,nav a:focus{color:var(--accent);border-bottom-color:var(--accent)}
+nav .brand{font-weight:600;color:var(--ink);margin-right:auto;text-transform:none;letter-spacing:0;font-size:14px;white-space:nowrap}
+
+/* ---------- Layout ---------- */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px 110px}
+header.hero{padding:66px 0 10px}
+.heroflex{display:flex;gap:36px;align-items:flex-start}
+.herotext{flex:1 1 auto;min-width:0}
+.portrait{
+  flex:0 0 auto;width:154px;height:154px;border-radius:50%;object-fit:cover;object-position:50% 22%;
+  border:2px solid rgba(217,178,106,.45);box-shadow:0 8px 26px rgba(0,0,0,.4);margin-top:8px;
+}
+.cta{margin:20px 0 0}
+.btn{
+  display:inline-block;font-family:inherit;font-size:12.5px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(217,178,106,.55);border-radius:3px;
+  padding:10px 20px;text-decoration:none;transition:background .15s,color .15s;
+}
+.btn:hover,.btn:focus{background:var(--accent);color:#0d1b2c;border-color:var(--accent)}
+h1{font-size:41px;font-weight:600;letter-spacing:-.015em;margin:0 0 10px;line-height:1.08;color:#fff}
+.standfirst{font-size:19px;color:var(--muted);font-style:italic;margin:0 0 22px;line-height:1.45}
+.contact{font-size:14px;color:var(--muted);line-height:2}
+.contact a{color:var(--link);text-decoration:none;border-bottom:1px solid rgba(227,198,143,.3)}
+.contact a:hover{border-bottom-color:var(--link)}
+.contact .sep{margin:0 9px;color:var(--rule-strong)}
+
+section{margin-top:52px;scroll-margin-top:64px}
+h2{
+  font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.17em;
+  color:var(--accent);border-bottom:1px solid var(--rule-strong);
+  padding-bottom:6px;margin:0 0 20px;
+}
+h3{font-size:18px;font-weight:600;margin:0 0 3px;line-height:1.3;color:#fff}
+p{margin:0 0 15px}
+.lede{font-size:18.5px;line-height:1.62}
+
+/* ---------- Statement pull ---------- */
+.pull{
+  border-left:3px solid var(--accent);
+  padding:2px 0 2px 22px;margin:26px 0;
+  font-size:19px;font-style:italic;color:#f4f0e6;line-height:1.5;
+}
+
+/* ---------- Cards / entries ---------- */
+.entry{margin-bottom:26px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.entry:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.entry-head{display:flex;justify-content:space-between;gap:18px;align-items:baseline;flex-wrap:wrap}
+.entry-date{font-size:13.5px;color:var(--faint);font-style:italic;white-space:nowrap}
+.entry-where{font-size:14.5px;color:var(--muted);font-style:italic;margin:2px 0 8px}
+.entry-body{font-size:16px}
+.entry-body ul{margin:8px 0 0 20px;padding:0}
+.entry-body li{margin-bottom:5px}
+
+/* ---------- Study grid ---------- */
+.studies{display:grid;gap:16px}
+.study{
+  background:var(--page-2);border:1px solid var(--rule);border-radius:4px;
+  padding:20px 22px;
+}
+.study .role{
+  font-size:11.5px;text-transform:uppercase;letter-spacing:.15em;
+  color:var(--accent);font-weight:600;margin-bottom:6px;
+}
+.study h3{font-size:17px;margin-bottom:7px}
+.study p{font-size:15.5px;margin:0 0 10px;color:var(--ink)}
+.study .meta{font-size:13px;color:var(--faint);font-style:italic;line-height:1.6}
+
+/* ---------- Artefact strip ---------- */
+.artefacts{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:700px){.artefacts{grid-template-columns:repeat(3,1fr)}}
+.artefact{
+  background:rgba(217,178,106,.09);border:1px solid rgba(217,178,106,.22);
+  border-radius:4px;padding:18px 18px 16px;
+}
+.artefact .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.artefact h3{font-size:16px;margin:5px 0 6px}
+.artefact p{font-size:14.5px;margin:0;color:var(--muted);line-height:1.5}
+
+/* ---------- Status chips ---------- */
+.chip{
+  display:inline-block;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;
+  border:1px solid var(--rule-strong);border-radius:2px;padding:2px 7px;
+  color:var(--muted);font-style:normal;vertical-align:2px;white-space:nowrap;
+}
+.chip.live{border-color:rgba(217,178,106,.5);color:var(--accent)}
+
+/* ---------- Lists ---------- */
+.pub-list{padding-left:0;margin:0;list-style:none;font-size:16px;counter-reset:item}
+.pub-list li{margin-bottom:16px;padding-left:26px;position:relative}
+.pub-list li::before{
+  content:counter(item);counter-increment:item;
+  position:absolute;left:0;top:1px;font-size:13px;color:var(--faint);
+}
+.plain{padding-left:20px;margin:0;font-size:16px}
+.plain li{margin-bottom:8px}
+
+.tags{font-size:14.5px;color:var(--ink);line-height:2.1}
+.tags span{display:inline-block;margin-right:12px}
+.tags span::after{content:"·";color:var(--rule-strong);margin-left:12px}
+.tags span:last-child::after{content:""}
+
+/* ---------- Note box ---------- */
+.note{
+  background:var(--page-2);border:1px solid var(--rule);border-left:3px solid var(--accent);
+  padding:16px 20px;font-size:15px;color:var(--muted);border-radius:3px;
+}
+.note strong{color:var(--ink)}
+
+/* ---------- TODO marker ---------- */
+.todo{
+  background:rgba(240,196,102,.16);color:#f3d9a3;font-style:italic;
+  padding:1px 5px;border-radius:2px;font-size:.95em;
+  border-bottom:1px dotted rgba(240,196,102,.5);
+  box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+
+footer{
+  margin-top:70px;padding-top:18px;border-top:1px solid var(--rule-strong);
+  font-size:13px;color:var(--faint);display:flex;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;
+}
+footer a{color:var(--link);text-decoration:none}
+
+a.inline{color:var(--link);text-decoration:none;border-bottom:1px solid rgba(227,198,143,.3)}
+a.inline:hover{border-bottom-color:var(--link)}
+
+/* ---------- Responsive ---------- */
+@media(max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 20px 70px}
+  nav .navwrap{padding:10px 20px;gap:2px 14px;font-size:11px}
+  nav .brand{width:100%;margin-bottom:4px}
+  header.hero{padding:38px 0 6px}
+  h1{font-size:31px}
+  .standfirst{font-size:17px}
+  .pull{font-size:17px;padding-left:16px}
+  .contact .sep{display:none}
+  .contact a{display:block}
+  .heroflex{flex-direction:column-reverse;gap:20px;align-items:flex-start}
+  .portrait{width:118px;height:118px;margin-top:0}
+}
+
+/* ---------- Print: invert to paper ---------- */
+@media print{
+  nav{display:none}
+  html{scroll-behavior:auto}
+  body{background:#fff;color:#111;font-size:10.5pt;line-height:1.42}
+  h1,h3{color:#000}
+  h2{color:#000;border-bottom:1px solid #999;font-size:9pt;margin-bottom:8pt}
+  .standfirst,.entry-where,.contact,.muted{color:#333}
+  .entry-date,.study .meta,footer{color:#555}
+  .wrap{max-width:none;padding:0}
+  header.hero{padding:0 0 4pt}
+  h1{font-size:21pt}
+  .standfirst{font-size:11pt;margin-bottom:8pt}
+  .contact{font-size:8.5pt;line-height:1.5}
+  .contact a,a,a.inline{color:#000!important;border-bottom:none!important}
+  section{margin-top:16pt;page-break-inside:avoid}
+  h3{font-size:11pt}
+  .study,.artefact,.note{border:1px solid #bbb;background:#fff;padding:9pt;color:#111}
+  .study p,.artefact p,.note{color:#222}
+  .artefacts{grid-template-columns:repeat(3,1fr)}
+  .pull{font-size:11pt;margin:10pt 0;border-left:3px solid #666;color:#111}
+  .entry{border-bottom:1px solid #ddd}
+  .chip{border-color:#999;color:#333}
+  .tags,.tags span,.entry-body,.plain,.pub-list{color:#111}
+  .tags span::after,.pub-list li::before{color:#777}
+  .study .role,.artefact .tag{color:#333}
+  .todo{background:#fff;border:1px dashed #999;color:#444}
+  .btn,.cta{display:none}
+  .heroflex{display:flex;gap:18pt}
+  .portrait{width:88px;height:88px;border:1px solid #999;box-shadow:none;margin-top:0}
+  footer{margin-top:18pt;border-top:1px solid #999}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="navwrap">
+    <span class="brand">Goodness&nbsp;I.&nbsp;Wariboko</span>
+    <a href="#research">Research</a>
+    <a href="#programme">Programme</a>
+    <a href="#publications">Papers</a>
+    <a href="#next">Next study</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+ <div class="heroflex">
+  <div class="herotext">
+  <h1>Goodness Iibi Wariboko</h1>
+  <p class="standfirst">Doctoral researcher in generative-AI governance for K–12 education · Educator · Computer scientist</p>
+  <div class="contact">
+    <a href="mailto:goodness@cybersafeai.org">goodness@cybersafeai.org</a>
+    <span class="sep">|</span>
+    <a href="https://orcid.org/0009-0000-3720-6190">ORCID 0009-0000-3720-6190</a>
+    <span class="sep">|</span>
+    <a href="https://www.linkedin.com/in/goodnesswariboko">linkedin.com/in/goodnesswariboko</a>
+    <span class="sep">|</span>
+    <a href="https://github.com/Goody47">github.com/Goody47</a>
+    <span class="sep">|</span>
+    <a href="https://cybersafeai.org">cybersafeai.org</a>
+    <span class="sep">|</span>
+    London, UK
+  </div>
+  <p class="cta"><a class="btn" href="goodness_wariboko_CV.pdf" download>Download My CV</a></p>
+  </div>
+  <img class="portrait" src="data:image/jpeg;base64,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" alt="Portrait photograph of Goodness Iibi Wariboko" width="154" height="154">
+ </div>
+</header>
+
+<!-- ===================== RESEARCH STATEMENT ===================== -->
+<section id="research">
+  <h2>Research statement</h2>
+
+  <p class="lede">There is no shortage of guidance on artificial intelligence in schools. There is a shortage of anything that tells a school leader what to do on Tuesday.</p>
+
+  <p>A single generative-AI incident in a school lands across five domains at once — <strong>safeguarding</strong>, <strong>cybersecurity</strong>, <strong>pedagogy</strong>, <strong>assessment integrity</strong> and <strong>behavioural analytics</strong>. A deepfake image built from scraped pupil photographs is simultaneously a safeguarding failure, a data-security failure, an assessment-context failure and a monitoring failure. Yet the national guidance governing each domain was written as though the other four were somebody else's problem. Leaders are left to perform the integration personally, in the middle of an incident, with no model of how the pieces relate.</p>
+
+  <div class="pull">My work treats safe AI integration in schools as a problem of governance <em>integration</em> rather than of any single domain — and takes the institution, not the pupil, as the unit of governance.</div>
+
+  <p>My doctoral programme designs and evaluates an integrated governance architecture for UK K–12 education in three connected parts: a five-layer framework anchored to duties schools already hold, an orchestration specification that routes one incident across whichever layers it touches, and a composite index that makes institutional readiness observable and comparable. The framework creates no new statutory duties. Schools have enough duties. It connects the ones already there.</p>
+
+  <p>The work is conducted as a single design-science research programme and evaluated prospectively through a two-round expert Delphi study and a scenario stress-test. I write the argument in public while it is under review, because the people best placed to tell me it is wrong are practitioners, and practitioners do not read the paper.</p>
+</section>
+
+<!-- ===================== RESEARCH INTERESTS ===================== -->
+<section id="interests">
+  <h2>Research interests</h2>
+  <div class="tags">
+    <span>Generative-AI governance in K–12 education</span>
+    <span>Safeguarding-by-design for educational AI</span>
+    <span>Assessment integrity in the AI era</span>
+    <span>Institutional readiness and composite indicators</span>
+    <span>Cybersecurity in school contexts</span>
+    <span>AI literacy across primary and secondary phases</span>
+    <span>Design-science research in educational technology</span>
+    <span>Delphi and expert-consensus methods</span>
+  </div>
+</section>
+
+<!-- ===================== DOCTORAL PROGRAMME ===================== -->
+<section id="programme">
+  <h2>Doctoral research programme</h2>
+
+  <p><strong>Thesis:</strong> <em>Governing Generative AI in K–12 Education: A Design Science Research Study of an Integrated Framework, Orchestration, and Measurement Architecture.</em></p>
+
+  <p>Submitted by publication as four connected studies, structured to the design-science arc — problem identification, design and development, demonstration, evaluation. Presented below in the order of the programme's architecture; manuscript numbers follow the order in which the papers were developed.</p>
+
+  <div class="studies">
+
+    <article class="study">
+      <div class="role">The gap · Manuscript 1</div>
+      <h3>Mapping the K–12 generative-AI governance gap</h3>
+      <p>A PRISMA-ScR scoping review of the 2020–2026 literature across the five governance domains, with a nested coverage matrix comparing published frameworks. The review finds that no existing K–12 framework operationalises all five domains as a single architecture, and that behavioural analytics is the most thinly governed of the five.</p>
+      <div class="meta">Design-science stage: problem identification · Protocol registered on OSF · Screening to Cohen's κ ≥ 0.70 · Target venue: <span class="todo">confirm — Computers &amp; Education</span></div>
+    </article>
+
+    <article class="study">
+      <div class="role">The framework · Manuscript 2</div>
+      <h3>CSAI-AIGF — a five-layer governance architecture for schools</h3>
+      <p>A governance framework whose every layer is anchored to an existing UK duty: Keeping Children Safe in Education, UK GDPR, NCSC guidance, and JCQ/Ofqual assessment regulation. It imposes no new obligations; it makes visible how obligations leaders already carry relate to one another when an AI incident crosses all of them at once.</p>
+      <div class="meta">Design-science stage: objectives, design and development · Evaluation via Delphi Round 1, currently in the field · Target venue: <span class="todo">confirm — British Journal of Educational Technology</span></div>
+    </article>
+
+    <article class="study">
+      <div class="role">The orchestration · Manuscript 4</div>
+      <h3>SEAOL — Secure Education AI Orchestration Layer</h3>
+      <p>A technology-neutral, privacy-by-design incident-response specification: the spine that routes a single reported incident to the right layers of the framework in the right order, with the data-minimisation and audit properties the underlying duties require. Demonstrated as a specified prototype rather than a deployed system.</p>
+      <div class="meta">Design-science stage: design, development and demonstration · Target venue: <span class="todo">confirm target journal</span></div>
+    </article>
+
+    <article class="study">
+      <div class="role">The measurement · Manuscript 3</div>
+      <h3>AILII — the AI Learning Integrity Index</h3>
+      <p>A school-level composite indicator of readiness for AI-integrated assessment: fifteen indicators scored 0–3 across five sub-indices — assessment-design maturity, disclosure infrastructure, authentication practice, policy clarity and regulatory alignment, and equity safeguards — normalised to 0–100 and expert-weighted through Delphi budget allocation. Built on OECD/JRC composite-indicator method. Its purpose is to move the unit of governance away from unreliable pupil-level AI detection and onto institutional readiness, which a school can actually change.</p>
+      <div class="meta">Design-science stage: evaluation · Signature artefact of the programme · Evaluated via Delphi Round 2 and a scenario stress-test · Target venue: <span class="todo">confirm — AI and Ethics (Springer)</span></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== ARTEFACTS ===================== -->
+<section id="artefacts">
+  <h2>Designed artefacts</h2>
+  <div class="artefacts">
+    <div class="artefact">
+      <div class="tag">Framework</div>
+      <h3>CSAI-AIGF</h3>
+      <p>Five-layer AI governance architecture for K–12, each layer anchored to an existing UK statutory duty.</p>
+    </div>
+    <div class="artefact">
+      <div class="tag">Specification</div>
+      <h3>SEAOL</h3>
+      <p>Privacy-by-design orchestration spine routing one incident across the layers it touches.</p>
+    </div>
+    <div class="artefact">
+      <div class="tag">Instrument</div>
+      <h3>AILII</h3>
+      <p>Delphi-weighted composite index: 15 indicators, five sub-indices, institutional readiness scored 0–100.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== METHODOLOGY ===================== -->
+<section id="method">
+  <h2>Methodology and research standards</h2>
+  <div class="entry-body">
+    <ul class="plain">
+      <li><strong>Design-science research</strong> across all four studies (Hevner et al., 2004; Peffers et al., 2007), treating the framework, the orchestration layer and the index as designed artefacts subject to formal evaluation.</li>
+      <li><strong>Two-round Delphi study</strong> conducted to CREDES reporting standards, with consensus defined a priori as ≥ 75% of the panel rating an item 4 or above. Panel: 8–20 adult teaching professionals — designated safeguarding leads, IT and network coordinators, digital learning leads and assessment coordinators.</li>
+      <li><strong>Evaluation framed by FEDS</strong> (Venable et al., 2016): a formative-artificial trajectory through expert Delphi, moving toward naturalistic-summative evaluation in a school setting.</li>
+      <li><strong>Scoping review to PRISMA-ScR</strong> (Tricco et al., 2018 / JBI), with a reproducible three-block Boolean search and dual screening.</li>
+      <li><strong>Composite-indicator construction</strong> following the OECD/JRC handbook, including normalisation, expert weighting and sensitivity analysis.</li>
+      <li><strong>Research ethics.</strong> The doctoral studies involve no minors and no pupil data. Protocols are pre-registered on the Open Science Framework.</li>
+    </ul>
+  </div>
+
+  <div class="note" style="margin-top:20px">
+    <strong>Stated limits.</strong> Evaluation is prospective and expert-based, not field-deployed. SEAOL is a specified and demonstrated prototype, not a live system. The focus is UK K–12, so cross-jurisdiction generality is argued rather than proven. Delphi figures appearing in working papers are illustrative worked examples pending completion of panel fielding.
+  </div>
+</section>
+
+<!-- ===================== PUBLICATIONS ===================== -->
+<section id="publications">
+  <h2>Publications and manuscripts</h2>
+
+  <h3 style="margin-bottom:12px">Under revision</h3>
+  <ol class="pub-list">
+    <li>
+      Wariboko, G. I. (2025). <em>Safe AI in Education: A Cybersecurity-Informed Framework for Ethical and Age-Appropriate Curriculum Design.</em> Submitted September 2025 to <em>Artificial Intelligence in Education</em> (AIIE); revision invited following peer review, with an expanded mixed-methods methodology section.
+      <span class="chip live">Revision invited</span>
+    </li>
+  </ol>
+
+  <h3 style="margin-top:26px;margin-bottom:12px">Peer-reviewed — in preparation</h3>
+  <ol class="pub-list">
+    <li>
+      Wariboko, G. I. (in preparation). <em>Mapping the K–12 generative-AI governance gap: a PRISMA-ScR scoping review across five governance domains.</em>
+      <span class="chip">Manuscript 1</span>
+    </li>
+    <li>
+      Wariboko, G. I. (in preparation). <em>CSAI-AIGF: a five-layer governance framework for generative AI in K–12 schools, with Delphi expert validation.</em>
+      <span class="chip">Manuscript 2</span>
+    </li>
+    <li>
+      Wariboko, G. I. (in preparation). <em>The AI Learning Integrity Index (AILII): a school-level composite indicator of institutional readiness for AI-integrated assessment.</em>
+      <span class="chip">Manuscript 3</span>
+    </li>
+    <li>
+      Wariboko, G. I. (in preparation). <em>SEAOL: a technology-neutral orchestration layer for privacy-by-design AI incident response in schools.</em>
+      <span class="chip">Manuscript 4</span>
+    </li>
+  </ol>
+
+  <h3 style="margin-top:26px;margin-bottom:12px">Applied and practitioner publications</h3>
+  <ol class="pub-list">
+    <li>Wariboko, G. I. (<span class="todo">year</span>). <em>Raising a Secure Family in the Age of AI.</em> <span class="todo">Publisher / self-published — confirm and add ISBN if any</span></li>
+    <li>Wariboko, G. I. (<span class="todo">year</span>). <em>Secure Together: a twelve-month family cyber-security planner.</em> CyberSafeAI.</li>
+  </ol>
+
+  <h3 style="margin-top:26px;margin-bottom:12px">Public writing</h3>
+  <p style="font-size:16px">A series of long-form articles translating the governance argument for practitioners, published on LinkedIn and Medium. Every factual claim is sourced inline to a primary document.</p>
+  <ol class="pub-list">
+    <li>Wariboko, G. I. (2026). <a class="inline" href="https://www.linkedin.com/pulse/six-claims-ai-schools-do-survive-checking-goodness-wariboko-ltsve/">Six Claims About AI in Schools That Do Not Survive Checking.</a> LinkedIn Articles.</li>
+    <li><span class="todo">Add 2–4 more of your strongest published pieces here, with dates and direct links.</span></li>
+  </ol>
+
+  <div class="note" style="margin-top:18px">
+    <strong>A note on status.</strong> Nothing above is listed as published or under review until it is. Manuscript status is updated as each paper is submitted.
+  </div>
+</section>
+
+<!-- ===================== NEXT STUDY / PROPOSAL ===================== -->
+<section id="next">
+  <h2>Proposed next study</h2>
+
+  <h3>From architecture to practice: building the institutional capability for AI literacy in primary schools</h3>
+  <p class="entry-where">A naturalistic evaluation of integrated generative-AI governance in real classrooms</p>
+
+  <p>The doctoral programme evaluates the architecture prospectively, with experts. The obvious and necessary next move — one the measurement paper names explicitly as future work — is a naturalistic-summative instantiation in schools, on a consented, DPIA-governed data platform.</p>
+
+  <p><strong>The argument for leading with the primary phase.</strong> In primary settings, AI literacy cannot rest on pupil competency: five- to eleven-year-olds cannot carry the burden of interrogating an AI system's output, and there is no external assessment apparatus of the kind that shapes practice at secondary level. The burden therefore falls on the adults and on the institution. AI literacy in the primary phase is substantially an <em>institutional capability</em> problem — and governance is the infrastructure that makes AI literacy teachable safely. That is precisely what this architecture supplies, and precisely what has never been tested in primary classrooms.</p>
+
+  <p>The proposed study places practitioner voice at the centre: schools use the framework, the orchestration spine and the readiness index in live conditions, with secondary settings retained as a small comparison set rather than a co-equal phase. Unlike the doctoral studies, this work engages directly with school communities, and so carries the full apparatus of enhanced DBS clearance, gatekeeper and parental consent, pupil assent, and data-protection impact assessment.</p>
+
+  <div class="note">
+    <strong>Availability.</strong> A full proposal — research questions, phasing, sampling, ethics and data-governance plan — is available on request, and can be tailored to a funder's stated priorities.
+  </div>
+</section>
+
+<!-- ===================== TEACHING ===================== -->
+<section id="teaching">
+  <h2>Teaching</h2>
+
+  <p style="font-size:16px">Over a decade of classroom practice underpins the research. The governance problem I study is one I have met as a teacher, not only as a reader.</p>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Computer Studies and Mathematics — WAEC examination level</h3>
+      <div class="entry-date">2013 – present</div>
+    </div>
+    <div class="entry-where"><span class="todo">Institution / independent online practice — name it</span> · online delivery</div>
+    <div class="entry-body">
+      Twelve years teaching Computer Studies and Mathematics to secondary-level learners preparing for the West African Examinations Council examinations, the regional equivalent of GCSE. Responsible for scheme of work, assessment preparation and individual learner progression.
+      <span class="todo">Add: approximate number of learners taught, and any outcome data you can stand behind.</span>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Teacher professional development — NAPPS Rivers State Chapter</h3>
+      <div class="entry-date">annually, <span class="todo">first year</span> – present</div>
+    </div>
+    <div class="entry-where">National Association of Proprietors of Private Schools (NAPPS), Rivers State Chapter · Port Harcourt, Nigeria · online delivery</div>
+    <div class="entry-body">
+      Contribute annually to online EdTech professional-development training for primary and secondary school teachers across the Port Harcourt area, organised by the NAPPS Rivers State Chapter.
+      Designed the three-day online conference programme <em>Modern Computing Education: From Foundations to AI</em> for secondary Computing teachers — a nine-session curriculum built on a twenty-to-thirty-minute Explain → Demonstrate → Do → Discuss → Apply cycle, covering programming pedagogy and computational thinking; AI literacy, AI ethics and classroom AI policy; cybersecurity teaching; assessment and misconception diagnosis; and curriculum leadership from Key Stage 3 to GCSE. The design is outcome-assessed rather than attendance-assessed: each participant leaves with a portfolio containing a redesigned lesson, an AI-enhanced classroom activity, a cybersecurity activity, a curriculum improvement, and a thirty-day action plan.
+      <span class="todo">Add: how many years you have delivered this, and roughly how many teachers have attended.</span>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Founder and lead instructor — NextGen Coders</h3>
+      <div class="entry-date">2025 – present</div>
+    </div>
+    <div class="entry-where">CyberSafeAI · online cohorts, learners aged 10–16</div>
+    <div class="entry-body">
+      Designed and delivered a structured youth programme in Python, game design and creative digital production across multiple cohorts, authoring the curriculum, lesson scripts, workbooks, parent communications and onboarding flow. Built safeguarding-by-default: parent-mediated enrolment, pseudonymised learner identifiers, and age-appropriate rules for AI use in which the AI questions, traces and checks understanding but never writes the learner's code.
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Founder and facilitator — JesTech Academy</h3>
+      <div class="entry-date">2026 – present</div>
+    </div>
+    <div class="entry-where">AI Business Operations Specialist Programme · twelve-week cohort accelerator for adult learners</div>
+    <div class="entry-body">
+      Designed and single-handedly deliver a twelve-week, no-fee accelerator combining weekly live sessions with asynchronous support and a portfolio-assessed outcome. Cohort 1 ran July–September 2026. The programme doubles as a practitioner research site for a consented study of asynchronous learner support, under an ethics rule that access to support never depends on consent to research.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APPLIED ===================== -->
+<section id="applied">
+  <h2>Applied work and built tools</h2>
+
+  <p style="font-size:16px">Each of these translates a principle from the research into something a practitioner can use. They are presented as applied practice, not as doctoral evidence.</p>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>VigilEd — safeguarding decision support for schools</h3>
+      <div class="entry-date">2025 – present</div>
+    </div>
+    <div class="entry-where">Live application: <a class="inline" href="https://vigiled.lovable.app">vigiled.lovable.app</a></div>
+    <div class="entry-body">
+      A decision-support web application for designated safeguarding leads, built to the same explainability-by-design constraint the framework argues for: every flag traces to a named factor and a specific text span, with pseudonymisation by default and data handling aligned to KCSIE and UK GDPR.
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>CSAI Family Shield</h3>
+      <div class="entry-date">2025</div>
+    </div>
+    <div class="entry-where">Open source · <a class="inline" href="https://github.com/Goody47">github.com/Goody47</a></div>
+    <div class="entry-body">
+      A browser-based family security companion translating safeguarding heuristics into household practice, released openly to support adaptation and reuse.
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>CyberSafeAI</h3>
+      <div class="entry-date">2024 – present</div>
+    </div>
+    <div class="entry-where"><a class="inline" href="https://cybersafeai.org">cybersafeai.org</a> · practitioner community</div>
+    <div class="entry-body">
+      Founded and lead an applied practice extending the school-governance work into family-facing cyber literacy and youth digital education, with an active practitioner community. The brand is held deliberately outside the doctoral evidence base and is declared as positionality.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BACKGROUND ===================== -->
+<section id="background">
+  <h2>Education and background</h2>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Doctor of Education (EdD), by publication</h3>
+      <div class="entry-date">February 2025 – late 2027 (expected)</div>
+    </div>
+    <div class="entry-where">Edgewood College · <span class="todo">supervisor name and title</span></div>
+    <div class="entry-body">
+      Taught modules completed: Academic Writing in Education; Quantitative Foundations; Qualitative Foundations; Program Evaluation; Curriculum Planning and Learning Design; Leadership in Education; Assistive Technology and Equity; AR/VR in Learning; Generative AI in Education; Strategic Decision-Making and Marketing. Final research submission by publication — four papers with integrating chapters.
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>MSc Cyber Security and Digital Forensics</h3>
+      <div class="entry-date">2022 – 2024</div>
+    </div>
+    <div class="entry-where">University of Portsmouth, UK</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Postgraduate Diploma in Education (PGDE), Mathematics</h3>
+      <div class="entry-date">September 2016 – December 2017</div>
+    </div>
+    <div class="entry-where">National Teachers' Institute, Kaduna, Nigeria</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>BSc Computer Science</h3>
+      <div class="entry-date">2008 – 2012</div>
+    </div>
+    <div class="entry-where">University of Port Harcourt, Nigeria</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Certifications</h3>
+    </div>
+    <div class="entry-body">
+      <span class="todo">Your LinkedIn profile has no Licenses &amp; Certifications section, so I could not retrieve these. List them here as: certification name — issuing body — year (and credential ID if you have one). Adding them to LinkedIn at the same time is worth the ten minutes.</span>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>Professional background — cybersecurity and digital forensics</h3>
+      <div class="entry-date"><span class="todo">years</span></div>
+    </div>
+    <div class="entry-where"><span class="todo">Organisation(s)</span></div>
+    <div class="entry-body">
+      <span class="todo">Two or three lines on your cybersecurity analysis and digital forensics practice — scope of work and the kind of problems handled. This is the part of your profile that most AI-in-education researchers cannot match; do not leave it blank.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills">
+  <h2>Methods and technical skills</h2>
+  <div class="tags">
+    <span>Design-science research</span>
+    <span>Delphi method (CREDES)</span>
+    <span>PRISMA-ScR scoping review</span>
+    <span>Composite-indicator construction (OECD/JRC)</span>
+    <span>Sensitivity analysis</span>
+    <span>Policy and regulatory analysis</span>
+    <span>Research ethics and DPIA</span>
+    <span>Python</span>
+    <span>Cybersecurity analysis</span>
+    <span>Digital forensics</span>
+    <span>Curriculum design</span>
+    <span>Rayyan · Zotero · OSF</span>
+  </div>
+</section>
+
+<!-- ===================== SERVICE ===================== -->
+<section id="service">
+  <h2>Professional memberships and service</h2>
+  <div class="entry-body">
+    <ul class="plain">
+      <li><strong>British Educational Research Association (BERA)</strong> — <span class="todo">account created; membership fee not yet paid. Pay it and change this line to "Member, 2026 –". Do not list BERA as a membership until the fee has cleared.</span></li>
+      <li><span class="todo">Add any further memberships (BCS, Advance HE, ALT are the usual ones for this field) and any peer review, committee or advisory work.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="font-size:16px">I am interested in doctoral scholarship opportunities in AI and education, research partnerships with school networks, and expert participation in the Delphi panel.</p>
+  <p style="font-size:16px">
+    <a class="inline" href="mailto:goodness@cybersafeai.org">goodness@cybersafeai.org</a> &nbsp;·&nbsp;
+    <a class="inline" href="https://orcid.org/0009-0000-3720-6190">ORCID</a> &nbsp;·&nbsp;
+    <a class="inline" href="https://www.linkedin.com/in/goodnesswariboko">LinkedIn</a> &nbsp;·&nbsp;
+    <a class="inline" href="https://github.com/Goody47">GitHub</a> &nbsp;·&nbsp;
+    <a class="inline" href="https://cybersafeai.org">CyberSafeAI</a>
+  </p>
+  <p style="font-size:16px">London, United Kingdom. Full curriculum vitae and research proposal available on request.</p>
+</section>
+
+<footer>
+  <span>Goodness Iibi Wariboko · Research portfolio</span>
+  <span>Last updated <span class="todo">Month Year</span></span>
+</footer>
+
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Goodness Iibi Wariboko",
+  "givenName": "Goodness",
+  "additionalName": "Iibi",
+  "familyName": "Wariboko",
+  "jobTitle": "Doctoral Researcher",
+  "email": "mailto:goodness@cybersafeai.org",
+  "identifier": "https://orcid.org/0009-0000-3720-6190",
+  "description": "Doctoral researcher designing an integrated generative-AI governance architecture for K-12 education.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "addressCountry": "GB"
+  },
+  "knowsAbout": [
+    "AI governance in education",
+    "Safeguarding",
+    "Assessment integrity",
+    "Design science research",
+    "Delphi method",
+    "Cybersecurity in schools",
+    "Digital forensics"
+  ],
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Edgewood College"
+  },
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "University of Portsmouth"},
+    {"@type": "CollegeOrUniversity", "name": "National Teachers' Institute, Kaduna"},
+    {"@type": "CollegeOrUniversity", "name": "University of Port Harcourt"}
+  ],
+  "sameAs": [
+    "https://orcid.org/0009-0000-3720-6190",
+    "https://www.linkedin.com/in/goodnesswariboko",
+    "https://github.com/Goody47",
+    "https://cybersafeai.org"
+  ]
+}
+</script>
+
+</body>
+</html>
